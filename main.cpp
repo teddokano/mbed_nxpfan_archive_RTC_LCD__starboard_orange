@@ -35,7 +35,7 @@ int main() {
     // get the current time from the terminal
     struct tm t;
 
-    if ( ((time_t)-1) == time( NULL ) ) {
+    if ( 0 == time( NULL ) ) {  // it should return ((time_t)-1) if it is not initialized but...
         lcd.locate( 0, 0 );
         lcd.printf( "please set time from terminal" );
 
